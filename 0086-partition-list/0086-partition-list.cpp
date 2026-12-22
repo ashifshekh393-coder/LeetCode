@@ -1,0 +1,26 @@
+class Solution {
+public:
+    ListNode* partition(ListNode* head, int x) {
+        ListNode* lo = new ListNode(100);
+        ListNode* hi = new ListNode(234);
+        ListNode* templo = lo;
+        ListNode* temphi = hi;
+        ListNode* temp = head;
+        while(temp!= NULL){
+            if(temp->val <x){
+                templo->next = temp;
+                temp = temp->next;
+                templo = templo->next;
+            }
+            else{ // temp-> val >= x
+                temphi->next = temp;
+                temp = temp->next;
+                temphi = temphi->next;
+
+            }
+        }
+        templo->next= hi->next;
+        temphi->next = NULL;
+        return lo->next;
+    }
+};
