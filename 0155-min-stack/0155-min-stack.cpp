@@ -6,15 +6,16 @@ public:
         min = LLONG_MAX;
     }
     
-    void push(long long value) {
+    void push(int value) {
+     long long x = (long long)value;
      if(st.size()==0){
-        st.push(value);
-        min = value;
+        st.push(x);
+        min = x;
      }
-     else if(value>=min) st.push(value);
+     else if(x>=min) st.push(x);
      else{
-        st.push(2*value-min);
-        min  = value;
+        st.push(2*x-min);
+        min  = x;
      }
     }
     
@@ -26,14 +27,14 @@ public:
        st.pop();
     }
     
-    long long top() {
+    int top() {
        if(st.top()<min){
-        return min;
+        return (int)min;
        }
-       else return st.top();
+       else return (int)st.top();
     }
 
-    long long getMin() {
-       return min;   
+    int getMin() {
+       return (int)min;   
     }
 };
