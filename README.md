@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0441-arranging-coins) |
+| [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0867-transpose-matrix) |
 | [2326-spiral-matrix-iv](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2326-spiral-matrix-iv) |
+| [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0155-min-stack) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
