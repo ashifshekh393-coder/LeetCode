@@ -1,6 +1,7 @@
 class Solution {
 public:
     vector<int> maxSlidingWindow(vector<int>& arr, int k) {
+        if(k==1) return arr;
         int n = arr.size();
         int ngi[n];
         stack<int> st;
@@ -19,11 +20,13 @@ public:
             
         }
         vector<int> ans;
+        int j = 0;
         for(int i = 0; i<n-k+1;i++){
-            int mx = arr[i]; // starting of window se
-            int j = i;
+            if(j<i) j = i;
+            int mx = arr[j]; // starting of window se
             while(j<i+k){ /// means is nge is inside window
                 mx = arr[j];
+                if(ngi[j]>=i+k) break;
                 j = ngi[j];
             }
             ans.push_back(mx);
