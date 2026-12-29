@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0441-arranging-coins) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1669-merge-in-between-linked-lists](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1669-merge-in-between-linked-lists) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
