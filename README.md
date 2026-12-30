@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
 | [0867-transpose-matrix](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0867-transpose-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
 | [0725-split-linked-list-in-parts](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
 ## Sliding Window
 |  |
 | ------- |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
 ## String
 |  |
 | ------- |
