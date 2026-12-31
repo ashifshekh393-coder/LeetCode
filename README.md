@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
 | [0867-transpose-matrix](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0867-transpose-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2326-spiral-matrix-iv](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0867-transpose-matrix) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2326-spiral-matrix-iv](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2326-spiral-matrix-iv) |
 | [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Depth-First Search
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0622-design-circular-queue) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ashifshekh393-coder/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Sliding Window
 |  |
 | ------- |
