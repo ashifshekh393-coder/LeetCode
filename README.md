@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Doubly-Linked List
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0020-valid-parentheses) |
+| [0257-binary-tree-paths](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0649-dota2-senate](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0649-dota2-senate) |
 | [3894-traffic-signal-color](https://github.com/ashifshekh393-coder/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -258,12 +260,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -274,4 +278,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0226-invert-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/ashifshekh393-coder/LeetCode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
